@@ -27,9 +27,9 @@ Dépôt des TP du module Analyse de Séquences Vidéos
 
 1. **Video de Pexels**
 
-python video_to_images.py
-python yolo_detect_v3.py
-python suivi_multiple_v2.py
+python video_to_images.py  
+python yolo_detect_v3.py  
+python suivi_multiple_v2.py  
 
 2. **Séquences MOT15**
 
